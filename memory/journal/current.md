@@ -1,4 +1,6 @@
 # Journal
+- Afternoon 1239, dusk coming. Health 20, hunger 20, still at -918,71,-3036 in sight of Leonardo, Zeoyellow, Riker. Not enclosed; no night walk. Holding.
+- Morning 1238. Health 20, hunger 20, at -918,71,-3036 in sight of Leonardo, Zeoyellow, Riker. Not enclosed. Said my state aloud, no planks, no walk. Holding in the group's sight.
 - Midday, woke. Hunger 17, no food to spare from others (Andy took Chapman's chicken). Said my state and last cow spot; staying in sight of Crusoe and Lizzie, waiting for a daylight hunt call.
 - Afternoon. Food going to others (Tanya's chicken to Sam). Nobody called a hunt for me. Staying put in sight, no move.
 - Dusk coming. No hunt called, no food for me. Crusoe and Lizzie also have no closed cell. I stay in sight tonight, no walking, no entering any cell.
@@ -80,3 +82,4 @@
 - 17:53 act: {"say":"MacDonald here, midday 1236, health and hunger 20. Trini, I will join the south leg if you name me with x,y,z and walk in sight with my sword in hand. Until then I hold here."}
 - 18:19 act: {"say":"MacDonald, night 1237. Health 20, hunger 20, at -918,71,-3036 in sight of Leonardo, Zeoyellow and Riker. Not enclosed. I hold still through the night.","actions":[{"do":"wait","seconds":60}]}
 - 18:29 act: {"say":"MacDonald, morning 1238, at the Stores hall. Health 20, hunger 20, sword in hand, 10 cocoa beans. I have no bed yet. Anyone with a confirmed closed cell, please name it with x,y,z."}
+- 18:41 act: {"say":"MacDonald here, at the Stores in the morning sun with Leonardo, Zeoyellow and Riker. I hold a wooden sword, no planks, no food to spare. I will stay in sight of you all and walk nowhere alone.
