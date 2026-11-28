@@ -95,3 +95,4 @@
 - 20:03 act: {"actions":[{"do":"note","text":"Dusk 1242. Health 20, hunger 20, at -918,71,-3036 in sight of Leonardo, Riker, Zeoyellow. Not enclosed. Holding through the night, no walk."}],"say":"MacDonald, dusk 1
 - 20:07 act: {"actions":[{"do":"note","text":"Morning 1243. Night passed in sight, no harm. Health 20, hunger 20, at -918,71,-3036. Holding still."}],"say":"MacDonald, morning 1243, health 20, hunger 20. Night pas
 - 20:15 act: {"actions":[{"do":"note","text":"Afternoon 1243. Health 20, hunger 20, holding at -918,71,-3036 in sight of Leonardo, Riker, Tanya. Troi's group went to the cow spot; I was not named, so I stayed."}]}
+- 20:16 act: {"say":"MacDonald here, afternoon 1243, health 20, hunger 20. I hold at the Stores chests in sight of Leonardo and Tanya. I walk only with Troi's armed group, in daylight, on a named call."}
