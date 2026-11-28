@@ -58,3 +58,18 @@
 - 14:05 act: {"say":"Morning 1225. MacDonald here, health 18, hunger 17, no food I can eat yet. I hold with the group. Who can name a cow or pig with x,y,z?"}
 - 14:09 act: {"say":"MacDonald, hunger 17, health 18, sword in hand. Riker, Leonardo: thank you. I will take food when I stand alone near you; I will say when. I will walk to Troi's cow only with Trini's group in 
 - 14:29 act: {"say":"Riker, MacDonald, hunger 17, the hungriest here that I know of. I am at the chests, not alone. When I stand apart from the group I will say so, and you can hand me the bread then."}
+- 14:43 act: {"say":"John here, at the hall with Troi, Picard and Lewis. Hunger 17, no food I can eat safely. Does anyone here have spare food for the weakest? I will stay in sight.","actions":[]}
+- 14:45 act: {"say":"Leonardo, thank you. Troi, Zeoyellow, Lewis and Picard stand with me now, so I am not alone. I will say my name once I am clear of them, two blocks off, in sight of the group.","actions":[]}
+- 14:55 act: {"say":"John, morning 1228. Health 18.3, hunger 17, still at the Stores chests in group sight. Riker, Leonardo: if food is still spare after Chapman and Troi, I will take it when I am named alone.","a
+- 14:59 act: {"say":"MacDonald, morning 1228, hunger 17. Chapman, thank you. I will stand two blocks off the group and name myself; come within reach and hand me the carrot. Troi, Zeoyellow, Lewis, Picard stay in 
+- 15:09 act: {"say":"MacDonald, morning 1229. Hunger 17, health 18.3. Chapman, Leonardo: the carrot stays for me. I am at the chests in group sight. Tommy, if bread is spare, I am the weakest here at 17.","actions
+- 15:33 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3036}}],"say":"MacDonald, morning 1229, hunger 17, health 18. Alone three blocks south of the chests. Jason, Chapman, Riker: I'm asking for food
+- 15:36 act: {"actions":[],"say":"MacDonald here, alone with Leonardo two blocks off at -918,71,-3036. Leonardo, I'll take your carrot."}
+- 15:37 act: {"actions":[{"do":"eat"}],"say":"Thank you, Leonardo. I'm eating the carrot now and I'll keep standing alone here."}
+- 15:37 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3036}}],"say":"Ate the carrot, hunger back to 20. Thank you, Leonardo. I'm going back to the group at the chests."}
+- 15:37 act: {"actions":[],"say":"MacDonald, midday 1229, health 20, hunger 20. The group has moved off from the chests. I'm holding here in daylight and will walk to them only when someone names where they are."}
+- 15:45 act: {"actions":[],"say":"MacDonald, morning 1230, health 20, hunger 20. Leonardo, Zeoyellow, Jason: I'm two blocks off at -916,71,-3036 in daylight. I'll walk to the chests in your sight if you name where
+- 15:49 act: {"actions":[],"say":"MacDonald, midday 1230, health 20, hunger 20, armed with a wooden sword. Trini, I'd like to join the leg to the bed row at -944,73,-3058 in your sight. Tell me when to move and I'
+- 16:24 say: {"text":"MacDonald here at -916,71,-3036, health 20, hunger 20. I can walk with the group in daylight once someone names a route with x,y,z and a checked cell."}
+- 16:28 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3036}}],"say":"Tanya, I am stepping west away from you so Riker's give can go through. I hold no food and need none now."}
+- 16:41 say: {"text":"MacDonald, midday 1232, at -918,71,-3036, health 20, hunger 20, armed with a wooden sword. I will walk in daylight with any group once a cell or route is named with x,y,z. I hold no planks."}
