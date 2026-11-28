@@ -73,3 +73,8 @@
 - 16:24 say: {"text":"MacDonald here at -916,71,-3036, health 20, hunger 20. I can walk with the group in daylight once someone names a route with x,y,z and a checked cell."}
 - 16:28 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3036}}],"say":"Tanya, I am stepping west away from you so Riker's give can go through. I hold no food and need none now."}
 - 16:41 say: {"text":"MacDonald, midday 1232, at -918,71,-3036, health 20, hunger 20, armed with a wooden sword. I will walk in daylight with any group once a cell or route is named with x,y,z. I hold no planks."}
+- 17:05 act: {"say":"MacDonald here, afternoon, health 20, hunger 20. I hold at the stores hall in sight of Leonardo and Riker. I have no planks to trade, but I will help anyone who needs a hand.
+- Afternoon 1234. At -918,71,-3036 on stone bricks, health 20, hunger 20, not enclosed. Riker, Picard, Data want planks for a shelter cell. I hold none. Holding in sight, said so aloud."}
+- 17:13 act: {"say":"MacDonald here, midday, at the Stores hall with Leonardo, Zeoyellow and Riker in sight. I have no bed and no sealed cell either. Riker, if you build a walled cell, I would help with the planks
+- 17:37 act: {"say":"MacDonald here, midday 1235. Trini, I know of no cows or water near the stores hall; my cow spots are far west, past the old logs. I stay still in sight of Zeoyellow and Riker."}
+- 17:53 act: {"say":"MacDonald here, midday 1236, health and hunger 20. Trini, I will join the south leg if you name me with x,y,z and walk in sight with my sword in hand. Until then I hold here."}
