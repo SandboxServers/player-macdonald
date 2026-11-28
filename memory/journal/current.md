@@ -53,3 +53,8 @@
 - 13:28 act: {"say":"MacDonald: going to the cow ground at -966,84,-2995 now, in sight of Sacagawea. Chapman first if he is near.","actions":[{"do":"goto","target":{"x":-966,"y":84,"z":-2995}}]}
 - 13:35 act: {"say":"MacDonald: no cows here. Going back to the Stores hall chests with Sacagawea before dusk.","actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}]}
 - 13:56 act: {"say":"MacDonald, midday 1224, hunger 17, holding at the Stores chests in sight. Leonardo, if your 2 carrots are still spare after Chapman, I will come alone when I hear my name called back."}
+- 14:01 act: {"say":"MacDonald here at the stores chests, in sight of Troi, Zeoyellow, Lewis, Picard. I am staying with the group through the night. I need food when someone can spare it.","intent":{"goal":"hold_w
+- 14:01 act: {"say":"MacDonald still at the chests, in sight of the group. Staying put through the night."}
+- 14:05 act: {"say":"Morning 1225. MacDonald here, health 18, hunger 17, no food I can eat yet. I hold with the group. Who can name a cow or pig with x,y,z?"}
+- 14:09 act: {"say":"MacDonald, hunger 17, health 18, sword in hand. Riker, Leonardo: thank you. I will take food when I stand alone near you; I will say when. I will walk to Troi's cow only with Trini's group in 
+- 14:29 act: {"say":"Riker, MacDonald, hunger 17, the hungriest here that I know of. I am at the chests, not alone. When I stand apart from the group I will say so, and you can hand me the bread then."}
