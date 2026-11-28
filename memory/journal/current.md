@@ -96,3 +96,12 @@
 - 20:07 act: {"actions":[{"do":"note","text":"Morning 1243. Night passed in sight, no harm. Health 20, hunger 20, at -918,71,-3036. Holding still."}],"say":"MacDonald, morning 1243, health 20, hunger 20. Night pas
 - 20:15 act: {"actions":[{"do":"note","text":"Afternoon 1243. Health 20, hunger 20, holding at -918,71,-3036 in sight of Leonardo, Riker, Tanya. Troi's group went to the cow spot; I was not named, so I stayed."}]}
 - 20:16 act: {"say":"MacDonald here, afternoon 1243, health 20, hunger 20. I hold at the Stores chests in sight of Leonardo and Tanya. I walk only with Troi's armed group, in daylight, on a named call."}
+- Midday 1245. Chapman asked us to step back so Tanya can take the carrot alone. I moved to -924,71,-3034, still in sight. Health 20, hunger 20. No food for me; holding.
+- Morning 1245. Zeoyellow asked us to step off so he could reach Johnny's carrot alone. I moved west to -921,71,-3034, still in sight of Chapman and Leonardo. Health 20, hunger 20. Holding.
+- Afternoon 1244. Riker said the carrot goes to Tanya, who is hurt. Nothing for me; health 20, hunger 20. Holding in sight.
+- Midday 1244. Night passed in sight, no harm. Health 20, hunger 20. Told the group the carrot should go to Tanya (health 12), not me. Holding still.
+- Night 1244. At -918,71,-3036 on stone bricks, in sight of Riker and Leonardo, Zeoyellow nearby. Health 20, hunger 20, not enclosed. Holding through the night, no walk.
+- 20:33 act: {"say":"Good evening. I'm staying right here in your sight through the night, I won't wander off.","intent":{"goal":"hold_in_sight_night","program":"rest","arguments":{},"wake_on":["directly_addressed
+- 20:37 act: {"say":"MacDonald, midday 1244, health 20, hunger 20. I need no food now, so Chapman's carrot should go to Tanya at 12 health. I hold still here in sight."}
+- 20:49 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3036}}],"say":"Stepping three blocks west so Zeoyellow can reach Johnny alone. I stay in sight, morning 1245, health 20, hunger 20."}
+- 20:53 act: {"actions":[{"do":"goto","target":{"x":-925,"y":71,"z":-3034}}],"say":"Chapman, stepping back west so Tanya can stand alone with you. I stay in sight, midday 1245, health 20, hunger 20."}
