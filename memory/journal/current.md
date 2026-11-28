@@ -79,3 +79,4 @@
 - 17:37 act: {"say":"MacDonald here, midday 1235. Trini, I know of no cows or water near the stores hall; my cow spots are far west, past the old logs. I stay still in sight of Zeoyellow and Riker."}
 - 17:53 act: {"say":"MacDonald here, midday 1236, health and hunger 20. Trini, I will join the south leg if you name me with x,y,z and walk in sight with my sword in hand. Until then I hold here."}
 - 18:19 act: {"say":"MacDonald, night 1237. Health 20, hunger 20, at -918,71,-3036 in sight of Leonardo, Zeoyellow and Riker. Not enclosed. I hold still through the night.","actions":[{"do":"wait","seconds":60}]}
+- 18:29 act: {"say":"MacDonald, morning 1238, at the Stores hall. Health 20, hunger 20, sword in hand, 10 cocoa beans. I have no bed yet. Anyone with a confirmed closed cell, please name it with x,y,z."}
