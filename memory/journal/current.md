@@ -89,3 +89,5 @@
 - Afternoon 1241. Riker back at the Stores, health 12, hunger 17, still no checked cell; he holds 6 dark oak planks. I have no planks or food to give. Holding in sight, no walk.
 - Night 1240 passed in sight of Leonardo and Zeoyellow, no harm. Morning again: health 20, hunger 20. Holding at the chests.
 - Afternoon 1240. Worf gave Data a potato; nothing asked of me. Health 20, hunger 20. Holding in sight, no walk.
+- 19:31 act: {"say":"MacDonald, night 1241. Health 20, hunger 20, at the Stores hall in sight of Leonardo, Zeoyellow and Riker. Not enclosed. I hold still through the night, no walk."}
+- 19:39 act: {"say":"MacDonald, morning 1241. Health 20, hunger 20, sword in hand, at the Stores chests in group sight. No planks, no bed. I walk only on a named call with x,y,z."}
