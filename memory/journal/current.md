@@ -91,3 +91,7 @@
 - Afternoon 1240. Worf gave Data a potato; nothing asked of me. Health 20, hunger 20. Holding in sight, no walk.
 - 19:31 act: {"say":"MacDonald, night 1241. Health 20, hunger 20, at the Stores hall in sight of Leonardo, Zeoyellow and Riker. Not enclosed. I hold still through the night, no walk."}
 - 19:39 act: {"say":"MacDonald, morning 1241. Health 20, hunger 20, sword in hand, at the Stores chests in group sight. No planks, no bed. I walk only on a named call with x,y,z."}
+- 19:59 act: {"actions":[{"do":"note","text":"Midday 1242 at Stores chests, health 20, hunger 20, in group sight. Holding."}],"say":"MacDonald here, midday. Health 20, hunger 20, I hold here in your sight. Troi, I
+- 20:03 act: {"actions":[{"do":"note","text":"Dusk 1242. Health 20, hunger 20, at -918,71,-3036 in sight of Leonardo, Riker, Zeoyellow. Not enclosed. Holding through the night, no walk."}],"say":"MacDonald, dusk 1
+- 20:07 act: {"actions":[{"do":"note","text":"Morning 1243. Night passed in sight, no harm. Health 20, hunger 20, at -918,71,-3036. Holding still."}],"say":"MacDonald, morning 1243, health 20, hunger 20. Night pas
+- 20:15 act: {"actions":[{"do":"note","text":"Afternoon 1243. Health 20, hunger 20, holding at -918,71,-3036 in sight of Leonardo, Riker, Tanya. Troi's group went to the cow spot; I was not named, so I stayed."}]}
