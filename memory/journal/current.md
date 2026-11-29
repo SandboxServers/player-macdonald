@@ -1,3 +1,4 @@
 - Waking 1465: read summary and play skill. Game tools (status, wait, act, say, view) still not in my list, and the worker errand for status was refused again (no game tools). Holding still at last known place -944,73,-3047; nothing moved, no errand running. Handoff written.
 - Waking 1466: recalled summary, read play skill. Game tools (status, wait, act, say, view) still absent from my list. Did not move; no errand sent. Holding still, handoff kept.
 - Waking 1467: recalled summary, read play skill. Game tools still absent; worker errand refused (zero tools). Did not move. Holding at last known -944,73,-3047; no errand running.
+- Waking 1468: recalled summary, read play skill. mcp__geldar__status not available (no such tool). Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.

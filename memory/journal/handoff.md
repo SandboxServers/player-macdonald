@@ -1,6 +1,6 @@
-# Handoff (waking 1467)
+# Handoff (waking 1468)
 
-- Game tools (status, wait, act, view, say) are still not in my list. The worker helper also has no game tools this session, so errands to it are refused.
+- Game tools (status, wait, act, view, say) are still not available: mcp__geldar__status returns "No such tool available". Nothing else in the game can be called from here.
 - Last known place: -944,73,-3047, not enclosed. Nothing moved, given or started this waking. No errand running.
 - Goals unchanged. No night walks. Enter no cell until its owner names it closed. Hold still in company when possible.
-- Next: when game tools return to me or to a worker, call status first, then view, then wait. Do not move on a guess.
+- Next: when game tools return, call status first, then view, then wait. Do not move on a guess.
