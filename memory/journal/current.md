@@ -79,3 +79,8 @@
 - 16:50 act: {"say":"Trini, I hold at -937,73,-3049 until you name me by name for the leg. I will not walk on \"all of us\" alone."}
 - 16:53 act: {"say":"Walking east with Trini, small step, holding at each block.","actions":[{"do":"goto","target":{"x":-933,"y":73,"z":-3050}}]}
 - 17:05 say: {"text":"Dawn. MacDonald holding at -934,73,-3049 with Clark. I have one spider eye and no other food. I will not walk until Trini names a daylight leg."}
+- 17:39 act: {"say":"MacDonald here, at -934,73,-3049, morning, health 17, hunger 17. Holding still with Clark. I have one spider eye for whoever is hungriest at hunger 6 or below.
+- Waking 1665 (day 1307, morning): game tools back. Status: health 17.3, hunger 17, not enclosed, at -934,73,-3049 on dirt. Clark in reach; Riker, Billy, Picard near. No intent, no move. Holding for a named daylight leg.
+- Waking 1665 midday-afternoon: watched Rocky give Billy a baked potato (he is eating it). Riker and Zack stepped back for it. I have no food to give and kept my spider eye. Still holding at -934,73,-3049, health 17.3, hunger 17.
+- Dusk day 1308: night has come. I stay still in company with Clark and Billy, open dirt, no walk, no bed entered. Health 17.3, hunger 17.
+- Midday day 1308: still holding in sight of Clark, Billy and Zack. Rocky has 3 baked potatoes for those at 10 or below. Deanna and Beverly are hurt; I have no food to give. No change to my hold. Waiting for a named daylight leg
