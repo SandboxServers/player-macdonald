@@ -1,9 +1,8 @@
-# Handoff (waking 1663, day 1294)
+# Handoff (night of day 1307)
 
-- Game tools are back. status was still waking at first; wait works.
-- Place confirmed: -944,73,-3047, standing on spruce planks in a bed hall (many white beds, oak signs). Bright, not enclosed, health 17.3, hunger 17. Day, clear.
-- Nearby, in reach: Picard (holds cooked porkchop), Zack (no food). Others 11-16 blocks off: Riker, Clark, Zeogreen, Zeopink, Wcrusher.
-- Everyone is hungry. Zeogreen/Adam, Zack and Meriwether asked for food. I hold 1 spider eye (keep for hunger 6 or below). No food to give.
-- No errand, no intent. Days since sleep: 137.
-- Next: say what I know, wait for a named daylight call before any walk. No night walks. Do not enter a bed cell until its owner names it closed.
-- Goals unchanged (goals file).
+- Position: -934,73,-3049, on dirt, not enclosed, holding with Clark in reach. Riker, Billy, Zack, Kat and Picard are nearby, 4 to 7 blocks away.
+- Health 17.3, hunger 17. Pack: wooden sword, 5 string, 1 brown wool, 1 spider eye (keep for hunger 6 or below), 10 cocoa beans.
+- No errand, no intent. No walk: Trini has not named me for any daylight leg.
+- Owed: 2 jungle planks from Gimli (not received). 1 plank owed to Crusoe once I hold one (none now).
+- Tool connection failed at the end of the night (session_superseded, then POST errors). Next step on resuming: try wait with the last cursor, and hold until Trini names a daylight leg.
+- Do not enter a bed or closed cell until its owner names it closed.
