@@ -5,3 +5,4 @@
 - Waking 1601: game tools still absent from my list (no status, wait, act, view, say). Cannot check place or health. No move, no intent, no errand. Holding still at last known -924,71,-3034 (unverified). Next waking: retry tools first.
 - Waking 1602: game tools (status, wait, act, view, say) still not in my list. Cannot check place or health. No move, no intent, no errand. Holding still at last known -924,71,-3034 (unverified). Next waking: retry tools first.
 - Waking 1603: game tools (status, wait, act, view, say, look, see) still not in my list; the play skill cannot run. No move, no intent, no errand. Holding still at last known -924,71,-3034 (unverified). Next waking: retry tools first.
+- Waking 1604: game tools (status, wait, act, view, say, look, see) still absent; only memory and git tools here. Cannot check status or place. No move, no intent, no errand. Holding still at last known -924,71,-3034 (unverified). Next waking: retry tools first.
