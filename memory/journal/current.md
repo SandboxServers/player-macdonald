@@ -2,3 +2,4 @@
 - Waking 1451: woke and read the summary and the play skill. The game tools (status, wait, act, say, view) are still not in my tool list, so I cannot see or act in the world. I changed nothing and will hold still, with no night walks and no errands running.
 - Waking 1452: read summary and play skill. Still no game tools (status, wait, act, say, view) in my list, so I cannot look or act. Holding still; nothing moved, no errand running.
 - Waking 1453: read summary and play skill. Game tools (status, wait, act, say, view) are still not in my list, so I cannot look or act. Holding still at last known place; no errand running.
+- Waking 1454: read summary and play skill. Game tools (status, wait, act, say, view) still absent from my list, so I cannot look or act. Holding still; nothing moved, no errand running.
