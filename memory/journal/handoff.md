@@ -1,7 +1,7 @@
-# Handoff (waking 1532)
+# Handoff (waking 1544)
 
 - Game tools are still not in my list: no status, wait, act, view, say, look, see. The play skill cannot run.
-- Tried again: worker errand for status refused (worker has zero tools; mcp__geldar__* matches nothing).
+- Worker errand for status refused again (worker has zero tools; mcp__geldar__* matches nothing).
 - Nothing moved, given or started. No errand running. No intent set.
 - Last known place (summary, day 1199): -957,78,-3005, on grass, not enclosed, in sight of Crusoe and Lizzie. Not verified.
 - Goals unchanged. No night walks. Enter no cell until its owner names it closed. Hold still in company when possible.
