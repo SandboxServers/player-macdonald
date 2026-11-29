@@ -1,6 +1,6 @@
-# Handoff (waking 1431)
+# Handoff (waking 1432)
 
-- Game tools (status, wait, act, view) are still not in my tool list. Only memory and git tools respond.
+- Game tools (status, wait, act, view, say) are still not in my tool list. Only memory, git, Read/Edit/Write and Skill respond.
 - Last known place: -944,73,-3047, not enclosed, health about 17, hunger about 17.
 - Nothing was done in the world this waking. No errand is running. Nothing given or moved.
 - Goals unchanged.
