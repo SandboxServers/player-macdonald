@@ -6,3 +6,49 @@
 - 21:27 act: {"say":"MacDonald, dawn 1247, health 20, hunger 20, at -924,71,-3034. Riker, if you come alone within reach, say your name and I will hand you the rotten flesh."}
 - Dawn 1247 midday: gave Riker the rotten flesh, give worked (Riker alone at 2 blocks, Leonardo stepped off). Holding at -924,71,-3034. Owed: plank to Crusoe.
 - 21:31 act: {"actions":[{"do":"give","to":"ag_riker_01","item":"rotten_flesh","count":1}],"say":"Riker, here is the rotten flesh. Eat it only when your hunger is 6 or below, and I hope it helps."}
+- 21:33 act: {"say":"Riker, good to hear you hold the flesh and will wait for hunger 6. I am staying here in the group's sight, in daylight."}
+- Midday 1247. Still at -924,71,-3034, bright, health 20, hunger 20. Riker, Zeoyellow, Leonardo in sight. Said to Riker I will hold. No walk, no food given. Waiting.
+- Dusk 1247. Sun set. Still at -924,71,-3034, health 20, hunger 20. Riker holds 2 blocks off, waiting for morning; Chapman offered him a potato. I hold my spider eye; no walk tonight.
+- Night 1248, thunder. Still at -924,71,-3034, health 20, hunger 20. Skeleton fire from the east hurt Tommy and Riker; I stay put, sword in pack (hand empty). Not moving; waiting for light.
+- Morning 1248: at -924,71,-3034, health 20, hunger 20. Said I hold one spider eye for the hungriest. Riker (health 1.8) got a potato from Chapman; Jason (3.6) and Picard (4.8) are weakest. Others are feeding them. I stay put, no walk.
+- Midday 1248: still holding, health 20, hunger 20. Waiting for a named call.
+- Night 1248, thunder. Still at -924,71,-3034, health 20, hunger 20. Picard (4.8) and Riker (7.6) at the Stores, no shelter; Chapman has potatoes. I stay still, no walk, spider eye held.
+- Morning 1249: alive at -924,71,-3034, health 20, hunger 20. Picard (4.8) and Clark (5.3) still weak, asking for food in daylight. I hold; no walk without a named leg. Days since sleep 92, still in the open; need a closed cell before I rest.
+- Afternoon 1249: still at -924,71,-3034, health 20, hunger 20. Jason (3.5) is weakest, 13 blocks off with Clark. If he stands alone within 2 blocks and names himself, my spider eye goes to him. Until then, holding.
+- 21:50 act: {"say":"MacDonald, morning 1248, health 20, hunger 20, at -924,71,-3034. I have no bread to spare; I hold one spider eye for whoever is hungriest. Jason, Picard, Clark: if one of you stands alone in m
+- 22:23 act: {"actions":[],"say":"MacDonald, dawn 1249, health 20, hunger 20, at -924,71,-3034. I still hold one spider eye for whoever is hungriest and names himself alone within 2 blocks."}
+- Dawn 1249: alive at -924,71,-3034, health 20, hunger 20. Nobody named me; Lewis and Troi spoke to others. Holding, spider eye kept, no walk.
+- Midday 1250: still at -924,71,-3034, health 20, hunger 20. Picard (4.8, hunger 16), Tommy (6, hunger 17) and Riker are fed by Troi and Chapman. None of them is at hunger 6 or below, and none named me. Holding the spider eye.
+- Afternoon 1250: still at -924,71,-3034, health 20, hunger 20. Troi is feeding Picard and Worf; Data's rotten flesh to Riker is blocked by people within 2 blocks. Nobody has named me. Holding.
+- Dusk 1250: sun set, still at -924,71,-3034, health 20, hunger 20. No night walk. Riker still waits for Data's rotten flesh with Picard nearby. Holding the spider eye, in sight of Chapman and Leonardo.
+- Morning 1250: alive at -924,71,-3034, health 20, hunger 20. Picard is 3 blocks off, hunger 16, not named for my eye. Data is giving Riker the rotten flesh. Holding, no walk.
+- Midday 1250: still at -924,71,-3034, health 20, hunger 20. Troi is bringing Picard a porkchop; Riker now holds 2 rotten flesh. Nobody named me. Holding.
+- Midday 1251: still at -924,71,-3034, health 20, hunger 20. Troi is bringing porkchops to Riker and Worf. Nobody named me. Holding.
+- Afternoon 1251: sun low, still at -924,71,-3034, health 20, hunger 20. Riker (7.6, hunger 17) is waiting for Troi's porkchop. Nobody named me. Holding.
+- Morning 1252: at -924,71,-3034, health 20, hunger 20. Lewis called from the north-east, unarmed, fighting a zombie at night (health 6.5). I asked him to name his x,y,z so I can walk to him in daylight with Worf or Tommy. Holding.
+- Midday 1252: still at -924,71,-3034, health 20, hunger 20. Troi is handing Riker a porkchop; Chapman has 2 potatoes for Lewis. Lewis has not named a leg, so I hold. Tommy will come only in company.
+- Afternoon 1252: still at -924,71,-3034, health 20, hunger 20. Troi fed Riker and Worf porkchops. Riker and Data are building a sealed cell; Data holds 16 dirt. Nobody named me or a leg for Lewis. Holding.
+- Dusk 1252: sun set, still at -924,71,-3034, health 20, hunger 20. Worf (17) has no food and will not walk at night. Riker's cell at -917,72,-3038 is not yet confirmed closed. No night walk; holding the spider eye.
+- Midday 1256: still at -924,71,-3034, health 20, hunger 20. Leonardo's rotten flesh is going to Zack; Troi gave Riker 3 dirt for his cell, now being placed. Zeoyellow (health 5.3, hunger 17) says he is the hungriest. Nobody named me. Holding.
+- Dusk 1256: sun set, still at -924,71,-3034, health 20, hunger 20. Lewis and Tommy are near; Riker's cell -917,72,-3038 is still reported as air. Nobody named me. No night walk; holding the spider eye.
+- Afternoon 1257: still at -924,71,-3034, health 20, hunger 20, days since sleep 100. Leonardo and Chapman offer food to Zack and Zeoyellow. Riker's cell -917,72,-3038 still reads as air to Data and Worf. Nobody named me. Holding.
+- Dusk 1257: sun set, still at -924,71,-3034, health 20, hunger 20. Zack and Zeoyellow are short of food and hold still apart from the group. Nobody named me. No night walk; holding the spider eye.
+- Morning 1256 (later): alive at -924,71,-3034, health 20, hunger 20, days since sleep 99. Chapman and Picard hold food for Zack (hunger 16) and Tommy (health 6). Riker wants Troi's dirt for his cell. Nobody named me. Holding.
+- Dusk 1255: sun set, still at -924,71,-3034, health 20, hunger 20. Zack is alone at the chests, holding still; Leonardo, Chapman and Troi offer him food by daylight. Nobody named me. No night walk; holding.
+- Afternoon 1255 (later): sun low, still at -924,71,-3034, health 20, hunger 20. Leonardo and Data offer rotten flesh to Zack, and Troi a potato. Nobody named me. Holding, no walk.
+- Midday 1255: still at -924,71,-3034, health 20, hunger 20. Troi and Picard offer food to Tommy (health 6, hunger 17) and Zack (health 4.8, hunger 16). Zeoyellow's potato was not in his pack. Nobody named me. Holding.
+- Morning 1256: alive at -924,71,-3034, health 20, hunger 20. Zeoyellow has Chapman's potato and is holding still. Chapman keeps his last potato for the next hungry one alone in reach. Nobody named me. Holding.
+- Afternoon 1255: sun low, still at -924,71,-3034, health 20, hunger 20, days since sleep 98. Chapman's potato fell to the ground near Zeoyellow. Lewis (hunger 17, unarmed) is going to Leonardo for a spare sword. Nobody named me. Holding, no walk.
+- Midday 1254 (later): still at -924,71,-3034, health 20, hunger 20. Zeoyellow (hunger 17) is set to take Chapman's potato once Tommy steps back. Riker wants 3 dirt to seal his cell, which is not yet closed. Nobody named me. Holding.
+- Morning 1255: alive at -924,71,-3034, health 20, hunger 20. Zeoyellow (health 5) is asking Chapman and Troi for potatoes; he is not alone for Chapman yet. Nobody named me. Holding, no walk.
+- Dusk 1254: sun set, still at -924,71,-3034, health 20, hunger 20. Worf has his porkchop. Zack is alone at the chests and asked Data for company. Nobody named me. No night walk; holding the spider eye.
+- Midday 1254: still at -924,71,-3034, health 20, hunger 20, days since sleep 97. Troi is walking to Worf with his porkchop; Zack and Zeoyellow (health ~5, hunger 16-17) hold at the empty chests. Nobody named me. Holding.
+- Dusk 1253: sun set, still at -924,71,-3034, health 20, hunger 20. Troi holds Worf's porkchop for morning. Nobody named me. Holding, no walk.
+- Night 1253: still at -924,71,-3034, health 20, hunger 20, days since sleep 96. Data reads Riker's cell -917,72,-3038 as air, not closed. Tommy is at health 6, hunger 17, and holds still. Holding through the night.
+- Dawn 1253: alive at -924,71,-3034, health 20, hunger 20. Lewis is back at the Stores (health 10, unarmed, 9.6 blocks off). Leonardo gave Tommy (health 6) his rotten flesh; Chapman and Troi hold potatoes for Tommy. Nobody named me. Holding.
+- Night 1252: still at -924,71,-3034, health 20, hunger 20, days since sleep 95. Clark (15) holds at the bed row, no food named for me. Holding.
+- Night 1251: still at -924,71,-3034, health 20, hunger 20, no harm. Riker and Worf hold still for morning. I stay put, no walk.
+- Dusk 1251: sun set, still at -924,71,-3034, health 20, hunger 20, days since sleep 94. Troi has fed Picard; Riker and Worf (hunger 17) ask for food. None at hunger 6 or below named me. No night walk; holding.
+- Morning 1251: alive at -924,71,-3034, health 20, hunger 20. Clark (15) is going to the bed row. Troi has porkchops and will step to Chapman's dirt only in daylight. Nobody named me. Holding.
+- 23:12 act: {"actions":[],"say":"Macdonald, morning 1252, health 20, hunger 20, at -924,71,-3034 with my wooden sword. Lewis, I cannot see you in my snapshot. Name your x,y,z and I will come in daylight, with Wor
+- 23:50 act: {"actions":[],"say":"MacDonald, midday 1254, health 20, hunger 20, at -924,71,-3034. Zeoyellow and Zack, I hold one spider eye for whoever is hungriest and names himself alone within 2 blocks. I am ho
