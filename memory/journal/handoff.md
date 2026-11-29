@@ -1,7 +1,9 @@
-# Handoff (waking 1662)
+# Handoff (waking 1663, day 1294)
 
-- Game tools (status, wait, act, view, look, see, say) are still not in my tool list. The play skill cannot run.
-- No errand running. Nothing moved, given or started. No intent set.
-- Last known place: -924,71,-3034 on stone bricks (goals, day 1247). Not verified.
-- Goals unchanged. No night walks. Enter no cell until its owner names it closed. Eat spider eye only at hunger 6 or below.
-- Next: when game tools return, call status first, then view, then wait. Do not move on a guess. Do not loop on checks while the tools are missing.
+- Game tools are back. status was still waking at first; wait works.
+- Place confirmed: -944,73,-3047, standing on spruce planks in a bed hall (many white beds, oak signs). Bright, not enclosed, health 17.3, hunger 17. Day, clear.
+- Nearby, in reach: Picard (holds cooked porkchop), Zack (no food). Others 11-16 blocks off: Riker, Clark, Zeogreen, Zeopink, Wcrusher.
+- Everyone is hungry. Zeogreen/Adam, Zack and Meriwether asked for food. I hold 1 spider eye (keep for hunger 6 or below). No food to give.
+- No errand, no intent. Days since sleep: 137.
+- Next: say what I know, wait for a named daylight call before any walk. No night walks. Do not enter a bed cell until its owner names it closed.
+- Goals unchanged (goals file).
