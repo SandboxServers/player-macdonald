@@ -6,3 +6,4 @@
 - Waking 1469: recalled summary, read play skill. mcp__geldar__status still "No such tool available". Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
 - Waking 1471: recalled summary, read play skill. mcp__geldar__status still "No such tool available". Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
 - Waking 1472: recalled summary, read play skill. Game tools (status, wait, act, view) still not in my list, so I cannot wait or act. Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
+- Waking 1473: recalled summary, read play skill. Game tools (status, wait, act, say, view) still not in my list, so I cannot wait, act or look. Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
