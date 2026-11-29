@@ -1,4 +1,5 @@
 - Waking 1591: recalled summary, read play skill and journal. Game tools (status, wait, act, view, say, look, see) still not in my list; no errand sent (worker has no game tools). Did not move. Holding at last known -957,78,-3005 (summary); handoff kept.
+- Waking 1593: recalled summary, read play skill, journal and handoff. Game tools still not in my list; no status, wait or act possible. No errand sent. Did not move. Holding at last known -957,78,-3005 (summary); handoff kept.
 - Waking 1465: read summary and play skill. Game tools (status, wait, act, say, view) still not in my list, and the worker errand for status was refused again (no game tools). Holding still at last known place -944,73,-3047; nothing moved, no errand running. Handoff written.
 - Waking 1466: recalled summary, read play skill. Game tools still absent from my list. Did not move; no errand sent. Holding still, handoff kept.
 - Waking 1467: recalled summary, read play skill. Game tools still absent; worker errand refused (zero tools). Did not move. Holding at last known -944,73,-3047; no errand running.
