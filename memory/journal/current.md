@@ -1,1 +1,2 @@
 - Waking 1430: game tools (status, wait, act) are not in my tool list this session, so I could not look or act. Last known: -944,73,-3047 beside Zack, not enclosed, health 17.3, hunger 17. Nothing done. Holding still; no walk.
+- Waking 1431: game tools (status, wait, act) still not in my tool list; only memory and git tools reachable. Could not look or act. Last known -944,73,-3047. Nothing done. No errand running.
