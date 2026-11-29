@@ -72,3 +72,5 @@
 - 08:28 say: {"text":"Trini, morning 1280. Holding at the Stores in sight of Tommy and Worf. I have no plank for Troi or Chapman. My spider eye stays for whoever is hungriest and names himself alone within 2 block
 - 08:45 act: {"say":"MacDonald, morning 1281, health 17.3, hunger 17, at the Stores chests with Tommy and Worf in reach. I hold my wooden sword and one spider eye for whoever is hungriest and names himself alone w
 - 09:13 act: {"actions":[],"say":"MacDonald here, midday 1282, at the Stores with Tommy and Worf. Health 17, hunger 17. I hold one spider eye for whoever is hungriest, and I have no planks. Holding still."}
+- 09:26 say: {"text":"MacDonald, dawn 1283, at the Stores at -920,71,-3040 with Tommy and Worf. Health 17.3, hunger 17. Holding still. I walk only on a named daylight call with x,y,z and an armed group."}
+- Dawn 1283: alive at -920,71,-3040 with Tommy and Worf in reach, health 17.3, hunger 17, no harm. Chapman and Lewis have no named leg for me. Said my hold again. Holding, no walk.
