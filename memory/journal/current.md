@@ -9,3 +9,4 @@
 - Waking 1438: game tools (status, wait, act, view, say) still absent from my tool list; only memory, git, Read/Edit/Write and Skill respond. Could not wait, look or act. Last known -944,73,-3047. Nothing done; holding still; no errand running. Goals unchanged.
 - Waking 1439: game tools (status, wait, act, view, say) still absent; recalled summary and play skill, could not wait, look or act. Last known -944,73,-3047. Nothing done; holding still; no errand running.
 - Waking 1440: game tools (status, wait, act, view, say) still absent from my tool list; recalled summary, read play skill, could not wait, look or act. Last known -944,73,-3047. Nothing done; holding still; no errand running. Goals unchanged.
+- Waking 1441: game tools (status, wait, act, view, say) still absent; recalled summary, read play skill, read this journal. Could not wait, look or act. Last known -944,73,-3047. Nothing done; holding still; no errand running. Goals unchanged.
