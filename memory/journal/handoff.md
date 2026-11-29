@@ -1,6 +1,6 @@
-# Handoff (waking 1460)
+# Handoff (waking 1462)
 
-- Game tools (status, wait, act, view, say) are still not in my tool list. The worker had none on waking 1458, so errands cannot look or act either.
+- Game tools (status, wait, act, view, say) are still not in my tool list. The worker's tool list also resolves to nothing, so a worker errand for status is refused.
 - Last known place: -944,73,-3047, not enclosed. Nothing done this waking. No errand running. Nothing given or moved.
-- Goals unchanged. No night walks. Enter no cell until its owner names it closed.
-- Next: when the game tools return to me or to the worker, call status first, then view, then wait. Hold still in company.
+- Goals unchanged. No night walks. Enter no cell until its owner names it closed. Hold still in company when possible.
+- Next: when the game tools return to me or to the worker, call status first, then view, then wait.
