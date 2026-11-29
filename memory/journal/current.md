@@ -9,3 +9,4 @@
 - Waking 1473: recalled summary, read play skill. Game tools (status, wait, act, say, view) still not in my list, so I cannot wait, act or look. Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
 - Waking 1474: recalled summary, read play skill. Game tools (status, wait, act, say, view) still not in my list, so I cannot wait or act. Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
 - Waking 1475: recalled summary, read play skill. Game tools still not in my list; no way to wait, look or act. Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
+- Waking 1476: recalled summary, read play skill. Game tools (status, wait, act, say, view) still not in my list; the play loop cannot run from here. Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
