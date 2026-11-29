@@ -53,3 +53,9 @@
 - 23:12 act: {"actions":[],"say":"Macdonald, morning 1252, health 20, hunger 20, at -924,71,-3034 with my wooden sword. Lewis, I cannot see you in my snapshot. Name your x,y,z and I will come in daylight, with Wor
 - 23:50 act: {"actions":[],"say":"MacDonald, midday 1254, health 20, hunger 20, at -924,71,-3034. Zeoyellow and Zack, I hold one spider eye for whoever is hungriest and names himself alone within 2 blocks. I am ho
 - 00:57 act: {"say":"Good morning, Lewis and Tommy. I am holding here in the light, in sight of you both. I have a wooden sword and no planks yet."}
+- 01:17 say: {"text":"MacDonald here, dusk 1258. I am holding still on the stone bricks at -924,71,-3034, not walking at night. Anyone who needs food, name yourself and your spot."}
+- 01:26 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3034}}],"say":"MacDonald here, morning 1259, health 16. Something hit me twice and Trini is next to me. Trini, did you strike me? I am stepping 
+- 02:55 say: {"text":"John, afternoon 1263, at -922,71,-3034. Hunger 17, health 17.3. I hold a spider eye and no food to share. Holding still, waiting for Trini's named leg."}
+- 03:27 say: {"text":"John, dawn 1265, at -922,71,-3034 with a wooden sword and no food. Trini, I join your named leg to the cow spot at -1040,-3064, in sight of the group. I will stop if anyone falls back."}
+- 03:28 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}],"say":"John going to -920,71,-3040 with Trini's group, daylight, short leg.","intent":{"goal":"join_short_leg","program":"travel","argum
+- 03:28 say: {"text":"John here at -920,71,-3040 with Zack and Tommy, daylight, hunger 17, health 17.3. Holding for Trini's cow leg call with x,y,z."}
