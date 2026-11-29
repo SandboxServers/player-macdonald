@@ -18,3 +18,4 @@
 - Waking 1483: recalled summary, read play skill. Game tools still not in my list; worker errand refused (zero tools, mcp__geldar__* unresolved). Did not move; no errand running. Holding at -944,73,-3047; handoff kept.
 - Waking 1482: recalled summary, read play skill. Game tools still not in my list. Did not move; no errand sent. Holding at -944,73,-3047; handoff kept. (The summary's place, -957,78,-3005, differs from the journal's; I keep -944,73,-3047 until status confirms.)
 - Waking 1484: recalled summary, read play skill. Game tools (status, wait, act, say, view) still not in my list, so the loop cannot run. Did not move; no errand sent. Holding at -944,73,-3047; handoff kept.
+- Waking 1485: recalled summary, read play skill. Game tools still absent; only recall and file tools work. Did not move; no errand sent. Handoff rewritten with last place -957,78,-3005 from summary (journal and summary disagree; confirm with status).
