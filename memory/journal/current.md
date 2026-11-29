@@ -11,3 +11,13 @@
 - Day 1273 to 1278: held at the Stores hall (-920,71,-3040) with Tommy and Worf through several nights. Zeoyellow declined my spider eye (it poisons him). Lewis got a sword from Leonardo. Still no named leg for me. Days since sleep 115 to 121.
 - Dawn 1278 to Dawn 1283: no harm. Tommy asked for a daylight leg; I named none. Holding, no walk.
 - Day 1283 midday: at -920,71,-3040 by the Stores chests, bright, health 17.3, hunger 17. Tommy and Worf in reach. Said I hold one spider eye for the hungriest who names himself alone. No named leg yet. Holding, no walk.
+- 09:32 act: {"say":"Good afternoon. Tommy and Worf, I am still here at the stores, safe in the daylight. Does anyone have a spare plank or a closed bed to share?"}
+- Day 1283 afternoon: quiet, bright, health 17.3, hunger 17. Said my plea for a plank or bed. No named leg, no walk. Holding with Tommy and Worf.
+- Night 1283: tried a night "rest" intent; it moved me to -944,73,-3047 at the white bed row (not enclosed) and then failed. Zack is beside me. I hold still now. Lesson: do not use rest as a hold; it walks at night.
+- Dawn 1284: no harm, health 17.3, hunger 17. Still at -944,73,-3047 beside Zack, not enclosed. Heard Billy is low and burning to the north; Clark holds at the bed row. No named daylight leg yet. Holding.
+- Midday 1284: Zack asked for my spider eye at hunger 17, same as mine. Declined; it stays for the lowest hunger who names himself alone. Still holding at -944,73,-3047, no walk.
+- Night 1284 to Dawn 1285: no harm, health 17.3, hunger 17. Picard and Zack in reach, group holding at the bed row. Troi asked for a plank for a sealed cell. No named leg for me. Holding, no walk. Days since sleep 128.
+- Day 1285 to Morning 1286: held still at -944,73,-3047 through a night, no harm, health 17.3, hunger 17. Nobody named me; no walk. Days since sleep 129.
+- 09:36 act: {"intent":{"goal":"hold_in_company_night","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_world_ticks":12000,"max_block_operat
+- 09:37 act: {"say":"Zack, I see you. I hold still here and will not walk in the dark. Keep your spider-eye call for daylight."}
+- 09:49 act: {"say":"Zack, I hear you. You are at hunger 17, the same as me, and the spider eye is for whoever is lowest. I will keep it for now and tell you when someone lower names himself."}
