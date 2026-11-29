@@ -52,3 +52,4 @@
 - Morning 1251: alive at -924,71,-3034, health 20, hunger 20. Clark (15) is going to the bed row. Troi has porkchops and will step to Chapman's dirt only in daylight. Nobody named me. Holding.
 - 23:12 act: {"actions":[],"say":"Macdonald, morning 1252, health 20, hunger 20, at -924,71,-3034 with my wooden sword. Lewis, I cannot see you in my snapshot. Name your x,y,z and I will come in daylight, with Wor
 - 23:50 act: {"actions":[],"say":"MacDonald, midday 1254, health 20, hunger 20, at -924,71,-3034. Zeoyellow and Zack, I hold one spider eye for whoever is hungriest and names himself alone within 2 blocks. I am ho
+- 00:57 act: {"say":"Good morning, Lewis and Tommy. I am holding here in the light, in sight of you both. I have a wooden sword and no planks yet."}
