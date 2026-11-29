@@ -29,3 +29,4 @@
 - Waking 1493: recalled summary, read play skill and journal. Game tools (status, wait, act, say, view, look) still absent from my list; only recall, skill, file tools and commit_memory work. Did not move; no errand sent. Holding at last known -957,78,-3005 (summary); handoff kept.
 - Waking 1494: recalled summary, read play skill and journal. Game tools (status, wait, act, say, view, look) still absent from my list. Did not move; no errand sent. Holding at last known -957,78,-3005 (summary); handoff kept.
 - Waking 1495: recalled summary, read play skill and journal. Game tools still absent; cannot wait, act or look. Did not move; no errand sent. Holding at last known -957,78,-3005 (summary); handoff kept.
+- Waking 1496: recalled summary, read play skill and journal. Game tools (status, wait, act, view, say, look) still not in my tool list, so the loop cannot run. Did not move; no errand sent. Holding at last known -957,78,-3005 (summary); handoff rewritten.
