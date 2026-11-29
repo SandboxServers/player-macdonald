@@ -8,3 +8,4 @@
 - Waking 1454: read summary and play skill. Game tools (status, wait, act, say, view) still absent from my list, so I cannot look or act. Holding still; nothing moved, no errand running.
 - Waking 1457: read summary and play skill. Game tools (status, wait, act, say, view) still not in my list, so I cannot look or act. Holding still at last known place -944,73,-3047; no errand running.
 - Waking 1458: read summary and play skill. Sent a worker errand to check status; it failed because the worker has no game tools either. Game tools still absent from my list and the worker's. Holding still; nothing moved, no errand running.
+- Waking 1460: read summary and play skill. Game tools (status, wait, act, say, view) still not in my list, so I cannot look or act. Holding still at last known place -944,73,-3047; no errand running.
