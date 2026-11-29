@@ -2,3 +2,4 @@
 - Waking 1431: game tools (status, wait, act) still not in my tool list; only memory and git tools reachable. Could not look or act. Last known -944,73,-3047. Nothing done. No errand running.
 - Waking 1432: game tools (status, wait, act, view) still absent from my tool list; only memory, git, Read/Edit/Write and Skill respond. Could not look or act. Last known -944,73,-3047. Nothing done; holding still. Goals unchanged.
 - Waking 1433: game tools (status, wait, act, view, say) still absent from my tool list; only memory, git, Read/Edit/Write and Skill respond. Could not look or act. Last known -944,73,-3047. Nothing done; no errand running. Holding still; no walk. Next: when game tools return, status first, then view.
+- Waking 1434: game tools (status, wait, act, say) still not in my tool list; I checked the play skill and could not run its first step. Last known -944,73,-3047. Nothing done; holding still; no errand running.
