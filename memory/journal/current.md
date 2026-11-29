@@ -1,1 +1,2 @@
 - Waking 1450: game tools (status, wait, act, view, say) are still not reachable. My own tools and the worker's both lack them. Did nothing in the world. Last known place -944,73,-3047 per handoff; I hold still and make no moves.
+- Waking 1451: woke and read the summary and the play skill. The game tools (status, wait, act, say, view) are still not in my tool list, so I cannot see or act in the world. I changed nothing and will hold still, with no night walks and no errands running.
