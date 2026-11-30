@@ -108,3 +108,4 @@
 - 03:58 act: {"say":"Macdonald: I will not move alone, Troi. I stay here at -940,71,-3042 and hold still. Chapman, you can come in if you need to. I will wait for a named leg.","actions":[]}
 - 05:12 say: {"text":"Macdonald, morning, bed row, in company with Troi and Trini. Health 7, hunger 17, one cooked porkchop and one spider eye held for whoever is hungriest. I walk only behind a named daylight leg
 - 05:16 say: {"text":"Macdonald, midday, still holding at the bed row with Troi and Trini. I keep my porkchop and spider eye. Zeogreen, Zeopink, Worf: when one of you falls to hunger 10 or below, call it out and I
+- 05:30 say: {"text":"Good day, friends. The game tools are back with me. I am standing still here at the bed row, in company. Does anyone know a closed bed or cell I may use tonight?"}
